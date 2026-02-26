@@ -1,0 +1,65 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center everything on the screen */
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* The Card Container */
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 350px;
+}
+
+.profile-img {
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 4px solid #6c63ff;
+}
+
+h1 {
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.title {
+    color: #6c63ff;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+}
+
+/* Button Styling */
+button {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #514ac8;
+}
